@@ -1,0 +1,20 @@
+/* Móviles pequeños */
+@custom-media --xsm (max-width: 479px);
+
+/* Móviles grandes */
+@custom-media --sm (min-width: 480px);
+
+/* Tablets */
+@custom-media --md (min-width: 768px);
+
+/* Laptops pequeñas */
+@custom-media --lg (min-width: 992px);
+
+/* Desktop estándar */
+@custom-media --xl (min-width: 1200px);
+
+/* Desktop grande */
+@custom-media --2xl (min-width: 1440px);
+
+/* Ultra Wide / 4K */
+@custom-media --3xl (min-width: 1920px);

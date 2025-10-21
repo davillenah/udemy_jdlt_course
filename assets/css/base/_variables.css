@@ -1,0 +1,21 @@
+:root {
+  /* 🎨 Colores */
+  --color-blanco: #ffffff;
+  --color-oscuro: #212121;
+  --color-primario: rgba(255, 193, 7, 1);
+  --color-secundario: #0097a7;
+  --color-gris: #757575;
+
+  /* 🔠 Tipografía */
+  --font-title: 10rem;
+  --font-subTitle: 2.8rem;
+
+  /* 📏 Breakpoints (para uso con clamp o calc) */
+  --bp-xsm: 350px; /* Móviles pequeños */
+  --bp-sm: 480px; /* Móviles grandes */
+  --bp-md: 768px; /* Tablets */
+  --bp-lg: 992px; /* Laptops pequeñas */
+  --bp-xl: 1200px; /* Desktop estándar */
+  --bp-2xl: 1440px; /* Desktop grande */
+  --bp-3xl: 1920px; /* Ultra Wide / 4K */
+}
